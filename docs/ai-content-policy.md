@@ -1,0 +1,13 @@
+# Educational explanation policy
+
+The user approved clearly labelled AI explanations with uncertainty when reviewed sources are unavailable. General education is now enabled for local testing through AI_ALLOW_GENERAL_EDUCATION=true in the ignored .env.ai-test file. The application and .env.example still default to false; production has not been changed.
+
+Prepared alternative: when the operator explicitly enables AI_ALLOW_GENERAL_EDUCATION=true, ordinary Islamic educational questions without eligible passages can use the existing FreeModel/Groq provider for a general explanation. Returned mode education includes verification not-source-verified, no verified citation cards, and a visible Not checked against reviewed sources label. This content is not placed into the shared validated FAQ cache or promoted to an approved passage. It follows existing private-history consent, idempotency, quotas, token reservations, fallback and cancellation controls.
+
+When eligible reviewed sources exist, the original grounded path remains unchanged. Exact sacred-text/reference lookups do not use model memory even with the alternative enabled. The generated explanatory path forbids fabricated reference IDs, verse numbers, URLs, direct long quotations and claims of scholarly verification; validators reject these patterns. Prompts require uncertainty for disputed details, no invented dialogue or scene filling, and no personal fatwas. These controls do not establish factual or scholarly accuracy; qualified review is still needed.
+
+Unchecked explanations omit numeric dates and historical quantities; validation rejects numeric characters. A small, publisher-referenced Badr editorial consistency note addresses a caravan-ownership reversal observed during testing. This note is explicitly not scholarly approval, is not an approved SourcePassage and does not create verified citation cards. Qualitative historical mistakes can still occur.
+
+Tests cover the strict default, enabled generation, unfamiliar topics, ordinary conversation, fabricated-reference/quotation rejection, exact-reference source-only behavior, private history authorization and frontend labeling. Two bounded live educational questions returned model explanations through Groq fallback after primary timeouts. These checks establish delivery and metadata behavior, not factual or scholarly accuracy. Earlier diagnostic answers contained factual errors; content review remains necessary.
+
+The local per-user daily allowance is 30,000 tokens so conservative primary-timeout reservations leave room for fallback. Provider limits remain unchanged. No commit, push or deployment was performed.

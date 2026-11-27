@@ -14,7 +14,10 @@
     "sources:ingest": "node --env-file-if-exists=.env scripts/ingest-sources.js",
     "admin:claim": "node --env-file-if-exists=.env scripts/admin-claim.js",
     "smoke:live": "node --env-file-if-exists=.env scripts/smoke-live.js",
-    "check:secrets": "node scripts/check-secrets.mjs"
+    "check:secrets": "node scripts/check-secrets.mjs",
+    "verify:ai:live": "node --env-file-if-exists=.env scripts/verify-ai-live.js",
+    "verify:ai:evaluation": "node scripts/verify-ai-evaluation.js",
+    "verify:sources:coverage": "node --env-file-if-exists=.env scripts/verify-source-coverage.js"
   },
   "dependencies": {
     "cors": "^2.8.6",
@@ -24,6 +27,7 @@
     "groq-sdk": "^1.6.0",
     "helmet": "^8.3.0",
     "mongoose": "^9.12.1",
+    "openai": "^7.65.0",
     "zod": "^4.6.7"
   },
   "overrides": {

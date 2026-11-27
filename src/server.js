@@ -2,7 +2,8 @@ import express from 'express';
 import { loadEnv } from './config/env.js';
 import { connectDatabase } from './config/database.js';
 import { initializeAdmin } from './config/firebaseAdmin.js';
-import { createGroqProvider } from './config/groq.js';
+import { createAIProvider } from './config/aiProvider.js';
+import { createAIControls } from './services/aiControls.js';
 import { createModels } from './models/index.js';
 import { MongoRepository } from './repositories/mongoRepository.js';
 import { createApp } from './createApp.js';
@@ -26,14 +27,18 @@ try {
   startupStage = 'MongoDB index initialization';
   const repo = new MongoRepository(connection, createModels(connection));
   await repo.initialize();
+  const controls=createAIControls(connection,env);
+  await controls.initialize();
+  await controls.recover();
+  repo.aiControls=controls;
   startupStage = 'Firebase Admin credentials';
   const firebase = await initializeAdmin(env);
   startupStage = 'Express initialization';
   // Vercel detects Express only when the entry file imports it directly.
-  createApp({ repo, firebase, provider: createGroqProvider(env), env, shutdownSignal: shutdown.signal }, app);
+  createApp({ repo, firebase, provider: createAIProvider(env,{controls}), env, shutdownSignal: shutdown.signal }, app);
   if (process.env.VERCEL !== '1') {
     server = app.listen(env.PORT, env.NODE_ENV === 'production' ? '0.0.0.0' : '127.0.0.1', () => console.info(JSON.stringify({ event: 'server_started', port: env.PORT })));
-    server.headersTimeout = 15000; server.requestTimeout = 30000; server.keepAliveTimeout = 5000;
+    server.headersTimeout = 15000; server.requestTimeout = 60000; server.keepAliveTimeout = 5000;
     server.on('error', async () => { console.error('Server listener failed.'); await stop(); process.exitCode = 1; });
   }
   connection.on('disconnected', () => console.warn('Database connection unavailable.'));

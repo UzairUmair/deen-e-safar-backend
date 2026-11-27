@@ -1,4 +1,4 @@
-import {classifyIntent,detectLanguage,localReply} from '../services/assistantIntent.js';
+import {classifyIntent,detectLanguage,localReply,navigationReply} from '../services/assistantIntent.js';
 import { academyRoutes } from './academy.js';
 import { ingestSource } from '../services/sourceIngestionService.js';
 import { Router } from 'express';
@@ -11,6 +11,7 @@ import { importGuest } from '../services/guestMigrationService.js';
 import { approvedFilter } from '../services/retrievalService.js';
 import { ApiError, missing } from '../utils/apiError.js';
 import { validReference } from '../config/catalog.js';
+import {citationMatches} from '../services/citationValidator.js';
 export function apiRoutes({ repo, firebase, ai, provider, env, shutdownSignal, audit }) {
   const router = Router(), users = userService(repo, firebase), accounts = accountService(repo);
   const id = value => parse(v.objectId, value);
@@ -20,11 +21,11 @@ export function apiRoutes({ repo, firebase, ai, provider, env, shutdownSignal, a
     const ready = repo.ready();
     let evidence = false;
     if (ready && ai.configured) { try { evidence = Boolean(await repo.one('SourcePassage', approvedFilter)); } catch { /* no readiness claim on failure */ } }
-    data(res, { status: ready ? 'ready' : 'not_ready', capabilities: { accounts: ready, providerConfigured: ai.configured, reviewedEvidence: evidence, generatedAI: ready && ai.configured && evidence } }, ready ? 200 : 503);
+    data(res, { status: ready ? 'ready' : 'not_ready', capabilities: { accounts: ready, providerConfigured: ai.configured, reviewedEvidence: evidence, generatedAI: ready && ai.configured && evidence, greetings: true, conversationAI: ready && ai.configured, generalEducationAI: ready && ai.configured && ai.generalEducationEnabled, sourceBrowsing: true, evidenceRequiredPerQuestion: true } }, ready ? 200 : 503);
   });
   const academy = academyRoutes({repo,provider,env,shutdownSignal,audit});
   router.use('/academy',academy.publicRoutes);
-  router.post('/ai/greeting',(req,res)=>{const body=parse(z.strictObject({question:z.string().trim().min(2).max(2000),language:z.enum(['auto','en','ur','roman-ur']).default('auto')}),req.body);if(classifyIntent(body.question)!=='greeting')throw new ApiError(401,'AUTH_REQUIRED','Sign in and verify your email to request source-grounded answers.');data(res,localReply('greeting',detectLanguage(body.question,body.language)));});
+  router.post('/ai/greeting',(req,res)=>{const body=parse(z.strictObject({question:z.string().trim().min(2).max(2000),language:z.enum(['auto','en','ur','roman-ur']).default('auto')}),req.body);const navigation=navigationReply(body.question,detectLanguage(body.question,body.language));if(navigation)return data(res,navigation);if(classifyIntent(body.question)!=='greeting')throw new ApiError(401,'AUTH_REQUIRED','Sign in and verify your email to request source-grounded answers.');data(res,localReply('greeting',detectLanguage(body.question,body.language)));});
   router.use(verifyFirebaseToken(firebase, users, env.FIREBASE_PROJECT_ID));
   router.use('/academy',academy.privateRoutes);
   router.post('/auth/sync', (req, res) => { parse(empty, req.body || {}); data(res, publicProfile(req.user)); });
@@ -71,12 +72,40 @@ export function apiRoutes({ repo, firebase, ai, provider, env, shutdownSignal, a
       await repo.remove('AIConversation', { _id: conversationId, userId: req.user._id }, session);
     }); data(res, { deleted: true });
   });
-  router.post('/ai/chat', (req, _res, next) => { req.validatedChat = parse(v.chat, req.body); next(); }, quota(repo, env), async (req, res) => {
+  router.post(['/ai/chat','/ai/chat/stream'], (req, _res, next) => { req.validatedChat = parse(v.chat, req.body); next(); }, quota(repo, env), async (req, res) => {
     const controller = new AbortController();
     const disconnect = () => { if (!res.writableEnded) controller.abort(); };
     req.on('aborted', disconnect); res.on('close', disconnect);
-    try { data(res, await ai.chat(req.user._id, req.validatedChat, AbortSignal.any([controller.signal, shutdownSignal]))); }
-    finally { req.off('aborted', disconnect); res.off('close', disconnect); }
+    const streaming=req.path.endsWith('/stream')&&env.AI_STREAMING_ENABLED!==false;
+    const signal=AbortSignal.any([controller.signal,shutdownSignal]);
+    const send=(event,value={})=>{if(!signal.aborted&&!res.writableEnded)res.write(`event: ${event}\ndata: ${JSON.stringify(value)}\n\n`);};
+    if(streaming){res.status(200).set({'Content-Type':'text/event-stream; charset=utf-8','Cache-Control':'no-store, no-transform','X-Accel-Buffering':'no'});res.flushHeaders();send('start');}
+    const heartbeat=streaming?setInterval(()=>{if(!signal.aborted)res.write(': keepalive\n\n');},10000):null;
+    try {
+      const work=()=>ai.chat(req.user._id,req.validatedChat,signal,streaming?send:undefined);
+      const validReplay=async result=>{
+        for(const citation of result.citations||[]){
+          const current=await repo.one('SourcePassage',{...approvedFilter,sourceId:citation.id});
+          if(!current || !citationMatches(current,citation))return false;
+        }
+        if(result.conversationId && !await repo.one('AIConversation',{_id:result.conversationId,userId:req.user._id}))return false;
+        return true;
+      };
+      const result=repo.aiControls?await repo.aiControls.once(req.user._id,req.validatedChat.requestId,req.validatedChat,work,validReplay):await work();
+      signal.throwIfAborted();
+      if(streaming){
+        // Nothing generated is delivered until server-side validation finishes.
+        for(const chunk of result.text.match(/.{1,120}/gs)||[]){
+          signal.throwIfAborted();
+          if(!res.write(`event: delta\ndata: ${JSON.stringify({text:chunk})}\n\n`))await new Promise(resolve=>{const done=()=>{res.off('drain',done);signal.removeEventListener('abort',done);resolve();};res.once('drain',done);signal.addEventListener('abort',done,{once:true});});
+        }
+        send('citations',{citations:result.citations});send('done',{data:result});res.end();
+      }else data(res,result);
+    } catch(error){
+      if(!streaming)throw error;
+      if(!signal.aborted){send('error',{code:error.code||'AI_UNAVAILABLE',message:error.status?error.message:'The answer could not be completed. Please retry.'});res.end();}
+    }
+    finally { if(heartbeat)clearInterval(heartbeat); req.off('aborted', disconnect); res.off('close', disconnect); }
   });
   router.post('/content-reports', async (req, res) => {
     const body = parse(v.report, req.body);
@@ -86,6 +115,7 @@ export function apiRoutes({ repo, firebase, ai, provider, env, shutdownSignal, a
     data(res, publicRecord(await repo.withOwner(req.user._id, session => repo.insert('ContentReport', { userId: req.user._id, ...body }, session))), 201);
   });
   router.use('/admin', requireAdmin);
+  router.get('/admin/ai/diagnostics', async (_req,res)=>data(res,{providerConfiguration:provider.configuration||{configured:provider.configured},...(repo.aiControls?await repo.aiControls.diagnostics():{tracking:'unavailable'}),approvedSourceRecords:await repo.models.SourcePassage.countDocuments(approvedFilter)}));
   router.get('/admin/sources', async (req, res) => res.json(await listPage(repo, 'SourcePassage', {}, page(req.query))));
   router.post('/admin/sources', async (req, res) => {
     const source = parse(v.proposedSource, req.body);

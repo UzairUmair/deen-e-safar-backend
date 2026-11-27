@@ -9,7 +9,7 @@ import { ApiError, missing } from '../utils/apiError.js';
 export const academyPreferences = { language: z.enum(['en', 'ur', 'roman-ur']).default('en'), difficulty: z.enum(['beginner', 'intermediate', 'advanced']).default('beginner'), mode: z.enum(['guided', 'ask', 'story']).default('guided') };
 export const startAcademy = z.strictObject({ lessonId: z.string().max(80), ...academyPreferences });
 export const changeAcademy = z.strictObject({ action: z.enum(['next', 'previous', 'save', 'finish']), expectedVersion: z.number().int().nonnegative(), note: z.string().max(4000).optional(), ...academyPreferences });
-export const explainAcademy = z.strictObject({ action: z.enum(['explain', 'simple', 'detail', 'example', 'summary', 'question', 'feedback', 'quiz']), quizKind: z.enum(['mcq','true-false']).default('mcq'), question: z.string().trim().min(3).max(1500).optional(), context: z.array(z.strictObject({question:z.string().max(1000),answer:z.string().max(2000)})).max(4).optional(), ...academyPreferences }).refine(v => ['question','feedback'].includes(v.action) || (!v.question && !v.context), 'Conversation context is allowed only for private questions and feedback.');
+export const explainAcademy = z.strictObject({ requestId:z.uuid().optional(), action: z.enum(['explain', 'simple', 'detail', 'example', 'summary', 'question', 'feedback', 'quiz']), quizKind: z.enum(['mcq','true-false']).default('mcq'), question: z.string().trim().min(3).max(1500).optional(), context: z.array(z.strictObject({question:z.string().max(1000),answer:z.string().max(2000)})).max(4).optional(), ...academyPreferences }).refine(v => ['question','feedback'].includes(v.action) || (!v.question && !v.context), 'Conversation context is allowed only for private questions and feedback.');
 export const scoreAcademy = z.strictObject({ assessmentId: z.uuid(), answers: z.array(z.number().int().min(0).max(3)).length(1), submissionId: z.uuid() });
 const output = z.strictObject({ answer: z.string().min(1).max(6000), sourceIds: z.array(z.string()).min(1).max(8), limitations: z.string().max(1000), keyTerms: z.array(z.string().max(100)).max(6), keyPoints: z.array(z.string().max(350)).max(5), uncertaintyNotes: z.array(z.string().max(350)).max(5) });
 const quizOutput = z.strictObject({ question: z.string().min(5).max(500), options: z.array(z.string().min(1).max(250)).min(2).max(4), correct: z.number().int().min(0).max(3), explanation: z.string().min(1).max(1500), sourceIds: z.array(z.string()).min(1).max(8) });
@@ -41,19 +41,21 @@ export function academyService(repo, provider, audit = () => {}) {
     return { ...lesson, steps, available: steps.every(s => s.available), providerConfigured: provider.configured };
   }
   async function generated(row, input, signal) {
+    const {requestId:ignoredRequestId,...contentInput}=input; input=contentInput;
     const lesson = academyLesson(row.lessonId), sources = await evidence(lesson, row.currentStep, input.language);
     const base = { lessonId: lesson.id, title: lesson.title, stepNumber: row.currentStep + 1, totalSteps: lesson.steps.length, learningObjectives: lesson.objectives, nextStepAvailable: row.currentStep + 1 < lesson.steps.length };
     if (!sources.length) return { ...base, generated: false, explanation: limited(input.language), sourceReferences: [], keyPoints: [], uncertaintyNotes: [lesson.limitation], knowledgeCheck: [] };
     if (!provider.configured) throw new ApiError(503, 'AI_NOT_CONFIGURED', 'The AI tutor is not configured. You can still read available source passages.');
-    const key = createHash('sha256').update(JSON.stringify([lesson.id,lesson.outlineVersion,row.currentStep,input,sources.map(s=>[s.sourceId,s.contentHash])])).digest('hex');
-    const reusable = !['question','feedback','quiz'].includes(input.action);
+    const key = createHash('sha256').update(JSON.stringify(['academy-prompt-v2',provider.modelVersion,lesson.id,lesson.outlineVersion,row.currentStep,input,sources.map(s=>[s.sourceId,s.contentHash,s.licenseMetadata])])).digest('hex');
+    const reusable = !['question','feedback','quiz'].includes(input.action) && repo.aiControls?.cacheEnabled!==false;
     // Cache only non-personal explanations; live approval is checked above on every use.
-    if (reusable && cache.get(key)?.until > Date.now()) return cache.get(key).value;
+    if (reusable && cache.get(key)?.until > Date.now()) return {...cache.get(key).value,cacheHit:true};
+    if(reusable && repo.aiControls){const shared=await repo.aiControls.cached(key);if(shared)return {...shared,cacheHit:true};}
     const work = async () => {
       let raw, usage={};
       const began = Date.now();
       try {
-        raw = await provider.complete([{ role:'system', content:SYSTEM }, { role:'user', content:JSON.stringify({ lesson: { title: lesson.title, objectives: lesson.objectives, limits: lesson.limitation, outline: lesson.steps.map(s=>s.title), currentStep:lesson.steps[row.currentStep].title }, request:input, evidence:sources.map(s=>({sourceId:s.sourceId,reference:s.reference,sourceType:s.sourceType,edition:s.edition,authenticity:s.authenticity,text:s.text})) }) }], AbortSignal.any([signal,AbortSignal.timeout(18000)]), { schema:input.action === 'quiz' ? quizSchema : schema, name:input.action === 'quiz' ? 'academy_quiz' : 'academy_step', onUsage:value=>{usage=value;} });
+        raw = await provider.complete([{ role:'system', content:SYSTEM }, { role:'user', content:JSON.stringify({ lesson: { title: lesson.title, objectives: lesson.objectives, limits: lesson.limitation, outline: lesson.steps.map(s=>s.title), currentStep:lesson.steps[row.currentStep].title }, request:input, evidence:sources.map(s=>({sourceId:s.sourceId,reference:s.reference,sourceType:s.sourceType,edition:s.edition,authenticity:s.authenticity,text:s.text})) }) }], AbortSignal.any([signal,AbortSignal.timeout(45000)]), { userId:row.userId, requestId:ignoredRequestId, schema:input.action === 'quiz' ? quizSchema : schema, name:input.action === 'quiz' ? 'academy_quiz' : 'academy_step', onUsage:value=>{usage=value;} });
       } catch (e) {
         if (e.status === 429) throw new ApiError(429,'AI_RATE_LIMITED','The tutor provider is busy. Try again later.');
         if (signal.aborted || /Abort|Timeout/.test(e.name)) throw new ApiError(504,'AI_TIMEOUT','The tutor request timed out. Retry when ready.');
@@ -70,6 +72,7 @@ export function academyService(repo, provider, audit = () => {}) {
       if (!validated) throw new ApiError(502,'CITATION_VALIDATION_FAILED','The tutor could not validate its references. No explanation was returned.');
       if (input.action === 'quiz') return { assessment: { ...parsed,id:randomUUID(),step:row.currentStep,language:input.language,contentHashes:sources.map(s=>s.contentHash) }, sourceReferences:validated.citations };
       const value = { ...base, generated:true, explanation:parsed.answer, keyTerms:parsed.keyTerms, keyPoints:parsed.keyPoints, uncertaintyNotes:parsed.uncertaintyNotes, limitations:parsed.limitations, sourceReferences:validated.citations, knowledgeCheck:[] };
+      if(reusable && repo.aiControls)await repo.aiControls.cache(key,value);
       if (reusable) { if (cache.size >= 100) cache.delete(cache.keys().next().value); cache.set(key,{value,until:Date.now()+300000}); }
       return value;
     };

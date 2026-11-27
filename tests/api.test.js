@@ -1,3 +1,4 @@
+import {createAIControls} from '../src/services/aiControls.js';
 import { test, before, after, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
@@ -427,4 +428,101 @@ test('assistant greetings, intent, unsaved follow-up context, guidance and revie
  provider.complete=async(...args)=>{const result=await complete(...args);await models.SourcePassage.updateOne({sourceId:source.sourceId},{$set:{reviewStatus:'rejected'}});return result;};
  await request(app).post('/api/ai/chat').set(auth('alice')).send({question:'patience'}).expect(200).then(r=>assert.equal(r.body.data.generated,false));
  await request(app).post('/api/ai/chat').set(auth('alice')).send({question:'hi',context:Array(9).fill({role:'user',content:'test'})}).expect(400);
+});
+
+async function controlled(work){
+ const controls=createAIControls(connection,env);await controls.initialize();
+ for(const model of Object.values(controls.models))await model.deleteMany({});
+ repo.aiControls=controls;
+ try{await work(controls);}finally{delete repo.aiControls;}
+}
+test('validated SSE emits real statuses, references, usage and a final response',async()=>{
+ await approveSource();
+ const result=await request(app).post('/api/ai/chat/stream').set(auth('alice')).send({question:'Explain patience',answerMode:'detailed',requestId:randomUUID()}).expect(200);
+ assert.match(result.headers['content-type'],/text\/event-stream/);
+ const events=[...result.text.matchAll(/event: ([a-z_]+)/g)].map(m=>m[1]);
+ assert.deepEqual(events.slice(0,4),['start','retrieving_sources','generating','validating']);
+ assert.ok(events.indexOf('delta')>events.indexOf('validating'));assert.ok(events.includes('citations'));assert.equal(events.at(-1),'done');
+ assert.doesNotMatch(result.text,/reasoning_content/);
+});
+test('invalid generated references never stream as a verified answer',async()=>{
+ await approveSource();provider.complete=async()=>JSON.stringify({answer:'Invented historical claim',sourceIds:['fake:reference'],limitations:''});
+ const r=await request(app).post('/api/ai/chat/stream').set(auth('alice')).send({question:'Explain patience'}).expect(200);
+ assert.doesNotMatch(r.text,/Invented historical claim/);assert.match(r.text,/CITATION_VALIDATION_FAILED/);
+});
+test('persistent chat idempotency saves one message pair and rechecks revoked evidence',async()=>controlled(async()=>{
+ await approveSource();const body={question:'Explain patience',requestId:randomUUID(),historyEnabled:true};
+ const first=await request(app).post('/api/ai/chat').set(auth('alice')).send(body).expect(200);
+ const second=await request(app).post('/api/ai/chat').set(auth('alice')).send(body).expect(200);
+ assert.equal(first.body.data.messageId,second.body.data.messageId);assert.equal(provider.calls,1);assert.equal(await models.AIMessage.countDocuments(),2);
+ await request(app).post('/api/ai/chat').set(auth('alice')).send({...body,question:'different message'}).expect(409);
+ await models.SourcePassage.updateOne({sourceId:source.sourceId},{$set:{reviewStatus:'rejected'}});
+ await request(app).post('/api/ai/chat').set(auth('alice')).send(body).expect(409);
+}));
+test('persistent FAQ cache avoids calls and invalidates when sources are withdrawn',async()=>controlled(async()=>{
+ await approveSource();const body={question:'What does the Quran teach about patience?',language:'en'};
+ await request(app).post('/api/ai/chat').set(auth('alice')).send({...body,requestId:randomUUID()}).expect(200);
+ const cached=await request(app).post('/api/ai/chat').set(auth('bob')).send({...body,requestId:randomUUID()}).expect(200);
+ assert.equal(cached.body.data.cacheHit,true);assert.equal(provider.calls,1);
+ await models.SourcePassage.updateOne({sourceId:source.sourceId},{$set:{reviewStatus:'rejected'}});
+ const withdrawn=await request(app).post('/api/ai/chat').set(auth('alice')).send({...body,requestId:randomUUID()}).expect(200);
+ assert.equal(withdrawn.body.data.generated,false);assert.equal(provider.calls,1);
+}));
+test('exact-reference lookup is zero-generation and diagnostics remain admin-only',async()=>{
+ await request(app).post('/api/ai/greeting').send({question:'Open prayer times'}).expect(200).then(r=>assert.equal(r.body.data.mode,'navigation'));
+ await approveSource();const r=await request(app).post('/api/ai/chat').set(auth('alice')).send({question:'Show Quran 2:153'}).expect(200);
+ assert.equal(r.body.data.mode,'reference');assert.equal(r.body.data.text,source.text);assert.equal(provider.calls,0);
+ await request(app).get('/api/admin/ai/diagnostics').set(auth('alice')).expect(403);
+ await request(app).get('/api/admin/ai/diagnostics').set(auth('admin')).expect(200);
+});
+
+test('screenshot greeting responds with zero model calls and no evidence-warning label',async()=>{
+ await request(app).post('/api/ai/chat').set(auth('alice')).send({question:'Hi'}).expect(200).then(r=>assert.equal(r.body.data.mode,'greeting'));
+ const question='Assalamualikum kia hal hai bhai';
+ const guest=await request(app).post('/api/ai/greeting').send({question,language:'auto'}).expect(200);
+ assert.equal(guest.body.data.mode,'greeting');assert.match(guest.body.data.text,/Wa alaikum assalam/);
+ const signedIn=await request(app).post('/api/ai/chat/stream').set(auth('alice')).send({question,language:'auto',requestId:randomUUID()}).expect(200);
+ assert.match(signedIn.text,/Wa alaikum assalam/);assert.doesNotMatch(signedIn.text,/Insufficient|manzoor shuda|event: generating/);assert.equal(provider.calls,0);
+ await request(app).post('/api/ai/greeting').send({question:'Assalamualaikum explain Badr'}).expect(401);
+});
+
+test('ordinary model conversation streams without source warnings, persists mode and stays owner-private',async()=>{
+ let sent;
+ provider.complete=async(messages)=>{provider.calls++;sent=messages[1].content;return JSON.stringify({answer:'Main sirf wohi jaanta hoon jo aap is chat mein batate hain.',sourceIds:[],limitations:''});};
+ const body={question:'tum hai mere bare mai kia pata hai',language:'auto',historyEnabled:true,requestId:randomUUID()};
+ const r=await request(app).post('/api/ai/chat').set(auth('alice')).send(body).expect(200);
+ assert.equal(r.body.data.mode,'conversation');assert.equal(r.body.data.citations.length,0);assert.equal(provider.calls,1);assert.ok(!sent.includes('alice@example.test'));
+ const saved=await request(app).get('/api/ai/conversations/'+r.body.data.conversationId).set(auth('alice')).expect(200);
+ assert.equal(saved.body.data.messages.find(row=>row.role==='assistant').mode,'conversation');
+ await request(app).get('/api/ai/conversations/'+r.body.data.conversationId).set(auth('bob')).expect(404);
+ const stream=await request(app).post('/api/ai/chat/stream').set(auth('alice')).send({...body,historyEnabled:false,requestId:randomUUID()}).expect(200);
+ assert.match(stream.text,/event: generating/);assert.match(stream.text,/conversation/);assert.doesNotMatch(stream.text,/event: retrieving_sources|Insufficient reviewed evidence/);
+});
+test('unsupported references cannot enter ordinary conversation and ambiguous religious intent stays limited',async()=>{
+ provider.complete=async()=>JSON.stringify({kind:'conversation',answer:'Fake religious reference Quran 99:999',sourceIds:[],limitations:''});
+ await request(app).post('/api/ai/chat').set(auth('alice')).send({question:'Tell me something about yourself'}).expect(502);
+ provider.complete=async()=>JSON.stringify({kind:'needs-evidence',answer:'Historical account requires evidence.',sourceIds:[],limitations:''});
+ const limited=await request(app).post('/api/ai/chat').set(auth('alice')).send({question:'Tell me about Bilal'}).expect(200);
+ assert.equal(limited.body.data.mode,'limited');assert.equal(limited.body.data.generated,false);
+});
+
+test('explicit educational policy streams unchecked explanations and persists their status',async()=>{
+ app=createApp({repo,firebase,provider,env:{...env,AI_ALLOW_GENERAL_EDUCATION:true},audit:()=>{}},express());
+ provider.complete=async()=>{provider.calls++;return JSON.stringify({kind:'education',answer:'Controlled qualitative educational explanation.',sourceIds:[],limitations:''});};
+ const r=await request(app).post('/api/ai/chat/stream').set(auth('alice')).send({question:'Yaar mujhe Gazwae Badar ke bare mai batao',language:'roman-ur',historyEnabled:true}).expect(200);
+ const block=r.text.split('\n\n').find(part=>part.startsWith('event: done'));
+ const result=JSON.parse(block.split('data: ')[1]).data;
+ assert.equal(result.mode,'education');assert.equal(result.verification,'not-source-verified');assert.deepEqual(result.citations,[]);assert.equal(provider.calls,1);
+ const saved=await request(app).get('/api/ai/conversations/'+result.conversationId).set(auth('alice')).expect(200);assert.equal(saved.body.data.messages.find(m=>m.role==='assistant').mode,'education');
+ await request(app).get('/api/ai/conversations/'+result.conversationId).set(auth('bob')).expect(404);
+ await request(app).get('/api/health').expect(200).then(reply=>assert.equal(reply.body.data.capabilities.generalEducationAI,true));
+});
+
+test('saved greetings persist both turns and continue in the same owner-scoped chat',async()=>{
+ const first=await request(app).post('/api/ai/chat').set(auth('alice')).send({question:'Assalamualaikum',historyEnabled:true}).expect(200);
+ const conversationId=first.body.data.conversationId;assert.ok(conversationId);assert.equal(first.body.data.mode,'greeting');
+ await request(app).post('/api/ai/chat').set(auth('alice')).send({question:'Hello',historyEnabled:true,conversationId}).expect(200);
+ const saved=await request(app).get('/api/ai/conversations/'+conversationId).set(auth('alice')).expect(200);
+ assert.equal(saved.body.data.messages.length,4);assert.equal(provider.calls,0);
+ await request(app).get('/api/ai/conversations/'+conversationId).set(auth('bob')).expect(404);
 });

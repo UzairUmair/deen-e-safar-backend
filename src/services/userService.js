@@ -29,6 +29,7 @@ export function userService(repo, firebase) {
       if (!Number.isFinite(age) || age < -60 || age > 300) throw new ApiError(409, 'REAUTH_REQUIRED', 'Sign in again before deleting your account.');
       await repo.update('User', { _id: user._id }, { status: 'deleting' });
       await repo.transaction(async session => {
+        await repo.aiControls?.purgeUser(user._id,session);
         for (const name of ['Bookmark', 'ReadingProgress', 'LearningProgress', 'QuizAttempt', 'AIMessage', 'AIConversation', 'ContentReport', 'RateBucket']) await repo.remove(name, { userId: user._id }, session);
       });
       try { await firebase.deleteUser(identity.uid); }

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const files = execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard'], { cwd: root, encoding: 'utf8' }).split('\0').filter(Boolean);
-const patterns = [/\bgsk_[A-Za-z0-9]{25,}/, /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/, /mongodb(?:\+srv)?:\/\/[^\s<>:@]+:([^\s<>@]+)@/];
+const patterns = [/\bfm_[a-f0-9]{32,}/, /\bgsk_[A-Za-z0-9]{25,}/, /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/, /mongodb(?:\+srv)?:\/\/[^\s<>:@]+:([^\s<>@]+)@/];
 const findings = [];
 for (const path of new Set(files)) {
   if (/\.(png|jpg|jpeg|webp|gif|ico|woff2?|ttf|mp[34]|glb|sqlite|zip|pdf)$/i.test(path)) continue;

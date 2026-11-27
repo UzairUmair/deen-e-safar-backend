@@ -1,0 +1,3065 @@
+[
+  {
+    "id": "academy:prophetic-example:en",
+    "lessonId": "academy:prophetic-example",
+    "language": "en",
+    "question": "Explain the evidence and limits for Studying the Prophetic example.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "33:21",
+      "21:107",
+      "17:36"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:prophetic-example:roman-ur",
+    "lessonId": "academy:prophetic-example",
+    "language": "roman-ur",
+    "question": "Studying the Prophetic example ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "33:21",
+      "21:107",
+      "17:36"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:prophetic-example:ur",
+    "lessonId": "academy:prophetic-example",
+    "language": "ur",
+    "question": "اسوۂ نبوی کا مطالعہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "33:21",
+      "21:107",
+      "17:36"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:first-revelation:en",
+    "lessonId": "academy:first-revelation",
+    "language": "en",
+    "question": "Explain the evidence and limits for First revelation: reading the evidence.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "96:1",
+      "96:2",
+      "96:3"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:first-revelation:roman-ur",
+    "lessonId": "academy:first-revelation",
+    "language": "roman-ur",
+    "question": "First revelation: reading the evidence ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "96:1",
+      "96:2",
+      "96:3"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:first-revelation:ur",
+    "lessonId": "academy:first-revelation",
+    "language": "ur",
+    "question": "پہلی وحی: شواہد کا مطالعہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "96:1",
+      "96:2",
+      "96:3"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hijrah:en",
+    "lessonId": "academy:hijrah",
+    "language": "en",
+    "question": "Explain the evidence and limits for Hijrah: a Quranic starting point.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "9:40"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hijrah:roman-ur",
+    "lessonId": "academy:hijrah",
+    "language": "roman-ur",
+    "question": "Hijrah: a Quranic starting point ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "9:40"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hijrah:ur",
+    "lessonId": "academy:hijrah",
+    "language": "ur",
+    "question": "ہجرت: قرآن سے آغاز کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "9:40"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:farewell:en",
+    "lessonId": "academy:farewell",
+    "language": "en",
+    "question": "Explain the evidence and limits for Enduring teachings and responsibility.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "5:3",
+      "49:13"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:farewell:roman-ur",
+    "lessonId": "academy:farewell",
+    "language": "roman-ur",
+    "question": "Enduring teachings and responsibility ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "5:3",
+      "49:13"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:farewell:ur",
+    "lessonId": "academy:farewell",
+    "language": "ur",
+    "question": "پائیدار تعلیمات اور ذمہ داری کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "5:3",
+      "49:13"
+    ],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:abu-bakr:en",
+    "lessonId": "academy:abu-bakr",
+    "language": "en",
+    "question": "Explain the evidence and limits for Abu Bakr (RA): a biography to review.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:abu-bakr:roman-ur",
+    "lessonId": "academy:abu-bakr",
+    "language": "roman-ur",
+    "question": "Abu Bakr (RA): a biography to review ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:abu-bakr:ur",
+    "lessonId": "academy:abu-bakr",
+    "language": "ur",
+    "question": "ابوبکرؓ: سوانح کا جائزہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:bilal:en",
+    "lessonId": "academy:bilal",
+    "language": "en",
+    "question": "Explain the evidence and limits for Bilal (RA): a biography to review.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:bilal:roman-ur",
+    "lessonId": "academy:bilal",
+    "language": "roman-ur",
+    "question": "Bilal (RA): a biography to review ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:bilal:ur",
+    "lessonId": "academy:bilal",
+    "language": "ur",
+    "question": "بلالؓ: سوانح کا جائزہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:khadijah:en",
+    "lessonId": "academy:khadijah",
+    "language": "en",
+    "question": "Explain the evidence and limits for Khadijah (RA): a biography to review.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:khadijah:roman-ur",
+    "lessonId": "academy:khadijah",
+    "language": "roman-ur",
+    "question": "Khadijah (RA): a biography to review ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:khadijah:ur",
+    "lessonId": "academy:khadijah",
+    "language": "ur",
+    "question": "خدیجہؓ: سوانح کا جائزہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:badr:en",
+    "lessonId": "academy:badr",
+    "language": "en",
+    "question": "Explain the evidence and limits for Badr: Quranic passages and their limits.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "3:123",
+      "8:9",
+      "8:10"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:badr:roman-ur",
+    "lessonId": "academy:badr",
+    "language": "roman-ur",
+    "question": "Badr: Quranic passages and their limits ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "3:123",
+      "8:9",
+      "8:10"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:badr:ur",
+    "lessonId": "academy:badr",
+    "language": "ur",
+    "question": "بدر: قرآنی شواہد اور ان کی حدود کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "3:123",
+      "8:9",
+      "8:10"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:uhud:en",
+    "lessonId": "academy:uhud",
+    "language": "en",
+    "question": "Explain the evidence and limits for Uhud: begin with the passage.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "3:121",
+      "3:152"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:uhud:roman-ur",
+    "lessonId": "academy:uhud",
+    "language": "roman-ur",
+    "question": "Uhud: begin with the passage ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "3:121",
+      "3:152"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:uhud:ur",
+    "lessonId": "academy:uhud",
+    "language": "ur",
+    "question": "احد: آیات سے آغاز کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "3:121",
+      "3:152"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:khandaq:en",
+    "lessonId": "academy:khandaq",
+    "language": "en",
+    "question": "Explain the evidence and limits for Khandaq: context needs review.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "33:9",
+      "33:10"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:khandaq:roman-ur",
+    "lessonId": "academy:khandaq",
+    "language": "roman-ur",
+    "question": "Khandaq: context needs review ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "33:9",
+      "33:10"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:khandaq:ur",
+    "lessonId": "academy:khandaq",
+    "language": "ur",
+    "question": "خندق: تاریخی سیاق کا جائزہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "33:9",
+      "33:10"
+    ],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hudaybiyyah:en",
+    "lessonId": "academy:hudaybiyyah",
+    "language": "en",
+    "question": "Explain the evidence and limits for Hudaybiyyah: sources before narrative.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hudaybiyyah:roman-ur",
+    "lessonId": "academy:hudaybiyyah",
+    "language": "roman-ur",
+    "question": "Hudaybiyyah: sources before narrative ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hudaybiyyah:ur",
+    "lessonId": "academy:hudaybiyyah",
+    "language": "ur",
+    "question": "حدیبیہ: روایت سے پہلے ماخذ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:makkah:en",
+    "lessonId": "academy:makkah",
+    "language": "en",
+    "question": "Explain the evidence and limits for Conquest of Makkah: source review.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:makkah:roman-ur",
+    "lessonId": "academy:makkah",
+    "language": "roman-ur",
+    "question": "Conquest of Makkah: source review ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:makkah:ur",
+    "lessonId": "academy:makkah",
+    "language": "ur",
+    "question": "فتح مکہ: ماخذ کا جائزہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "events",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:yusuf:en",
+    "lessonId": "academy:yusuf",
+    "language": "en",
+    "question": "Explain the evidence and limits for Yusuf: reading the Quranic account.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "12:4",
+      "12:5",
+      "12:6"
+    ],
+    "topic": "prophets",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:yusuf:roman-ur",
+    "lessonId": "academy:yusuf",
+    "language": "roman-ur",
+    "question": "Yusuf: reading the Quranic account ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "12:4",
+      "12:5",
+      "12:6"
+    ],
+    "topic": "prophets",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:yusuf:ur",
+    "lessonId": "academy:yusuf",
+    "language": "ur",
+    "question": "یوسفؑ: قرآنی بیان کا مطالعہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "12:4",
+      "12:5",
+      "12:6"
+    ],
+    "topic": "prophets",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:musa:en",
+    "lessonId": "academy:musa",
+    "language": "en",
+    "question": "Explain the evidence and limits for Musa: a prayer for understanding.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "20:25",
+      "20:26",
+      "20:27",
+      "20:28"
+    ],
+    "topic": "prophets",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:musa:roman-ur",
+    "lessonId": "academy:musa",
+    "language": "roman-ur",
+    "question": "Musa: a prayer for understanding ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "20:25",
+      "20:26",
+      "20:27",
+      "20:28"
+    ],
+    "topic": "prophets",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:musa:ur",
+    "lessonId": "academy:musa",
+    "language": "ur",
+    "question": "موسیٰؑ: فہم کی دعا کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "20:25",
+      "20:26",
+      "20:27",
+      "20:28"
+    ],
+    "topic": "prophets",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:reflection:en",
+    "lessonId": "academy:reflection",
+    "language": "en",
+    "question": "Explain the evidence and limits for Reading with reflection.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "38:29",
+      "20:114"
+    ],
+    "topic": "quran",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:reflection:roman-ur",
+    "lessonId": "academy:reflection",
+    "language": "roman-ur",
+    "question": "Reading with reflection ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "38:29",
+      "20:114"
+    ],
+    "topic": "quran",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:reflection:ur",
+    "lessonId": "academy:reflection",
+    "language": "ur",
+    "question": "غور و فکر کے ساتھ مطالعہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "38:29",
+      "20:114"
+    ],
+    "topic": "quran",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:patience:en",
+    "lessonId": "academy:patience",
+    "language": "en",
+    "question": "Explain the evidence and limits for Patience and prayer.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:153"
+    ],
+    "topic": "quran",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:patience:roman-ur",
+    "lessonId": "academy:patience",
+    "language": "roman-ur",
+    "question": "Patience and prayer ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:153"
+    ],
+    "topic": "quran",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:patience:ur",
+    "lessonId": "academy:patience",
+    "language": "ur",
+    "question": "صبر اور نماز کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:153"
+    ],
+    "topic": "quran",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hadith-method:en",
+    "lessonId": "academy:hadith-method",
+    "language": "en",
+    "question": "Explain the evidence and limits for Hadith: attribution before interpretation.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "hadith",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hadith-method:roman-ur",
+    "lessonId": "academy:hadith-method",
+    "language": "roman-ur",
+    "question": "Hadith: attribution before interpretation ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "hadith",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:hadith-method:ur",
+    "lessonId": "academy:hadith-method",
+    "language": "ur",
+    "question": "حدیث: تشریح سے پہلے حوالہ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "hadith",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:belief-conduct:en",
+    "lessonId": "academy:belief-conduct",
+    "language": "en",
+    "question": "Explain the evidence and limits for Faith and everyday conduct.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:177",
+      "4:36"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:belief-conduct:roman-ur",
+    "lessonId": "academy:belief-conduct",
+    "language": "roman-ur",
+    "question": "Faith and everyday conduct ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:177",
+      "4:36"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:belief-conduct:ur",
+    "lessonId": "academy:belief-conduct",
+    "language": "ur",
+    "question": "ایمان اور روزمرہ کردار کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:177",
+      "4:36"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:fasting:en",
+    "lessonId": "academy:fasting",
+    "language": "en",
+    "question": "Explain the evidence and limits for Fasting: purpose and responsibility.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:183",
+      "2:185"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:fasting:roman-ur",
+    "lessonId": "academy:fasting",
+    "language": "roman-ur",
+    "question": "Fasting: purpose and responsibility ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:183",
+      "2:185"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:fasting:ur",
+    "lessonId": "academy:fasting",
+    "language": "ur",
+    "question": "روزہ: مقصد اور ذمہ داری کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "2:183",
+      "2:185"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:speech:en",
+    "lessonId": "academy:speech",
+    "language": "en",
+    "question": "Explain the evidence and limits for Thoughtful speech.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "49:11",
+      "49:12",
+      "49:6"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:speech:roman-ur",
+    "lessonId": "academy:speech",
+    "language": "roman-ur",
+    "question": "Thoughtful speech ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "49:11",
+      "49:12",
+      "49:6"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:speech:ur",
+    "lessonId": "academy:speech",
+    "language": "ur",
+    "question": "سوچ سمجھ کر گفتگو کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "49:11",
+      "49:12",
+      "49:6"
+    ],
+    "topic": "fundamentals",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:wellbeing-hadith:en",
+    "lessonId": "academy:wellbeing-hadith",
+    "language": "en",
+    "question": "Explain the evidence and limits for Hadith: asking for well-being.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "hadith:2932"
+    ],
+    "topic": "hadith",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:wellbeing-hadith:roman-ur",
+    "lessonId": "academy:wellbeing-hadith",
+    "language": "roman-ur",
+    "question": "Hadith: asking for well-being ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "hadith:2932"
+    ],
+    "topic": "hadith",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:wellbeing-hadith:ur",
+    "lessonId": "academy:wellbeing-hadith",
+    "language": "ur",
+    "question": "حدیث: عافیت کی دعا کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [
+      "hadith:2932"
+    ],
+    "topic": "hadith",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-0:en",
+    "lessonId": "academy:sahaba-review-0",
+    "language": "en",
+    "question": "Explain the evidence and limits for Umar ibn Al-Khattab (RA).",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-0:roman-ur",
+    "lessonId": "academy:sahaba-review-0",
+    "language": "roman-ur",
+    "question": "Umar ibn Al-Khattab (RA) ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-0:ur",
+    "lessonId": "academy:sahaba-review-0",
+    "language": "ur",
+    "question": "عمر بن خطابؓ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-1:en",
+    "lessonId": "academy:sahaba-review-1",
+    "language": "en",
+    "question": "Explain the evidence and limits for Uthman ibn Affan (RA).",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-1:roman-ur",
+    "lessonId": "academy:sahaba-review-1",
+    "language": "roman-ur",
+    "question": "Uthman ibn Affan (RA) ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-1:ur",
+    "lessonId": "academy:sahaba-review-1",
+    "language": "ur",
+    "question": "عثمان بن عفانؓ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-2:en",
+    "lessonId": "academy:sahaba-review-2",
+    "language": "en",
+    "question": "Explain the evidence and limits for Ali ibn Abi Talib (RA).",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-2:roman-ur",
+    "lessonId": "academy:sahaba-review-2",
+    "language": "roman-ur",
+    "question": "Ali ibn Abi Talib (RA) ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-2:ur",
+    "lessonId": "academy:sahaba-review-2",
+    "language": "ur",
+    "question": "علی بن ابی طالبؓ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-3:en",
+    "lessonId": "academy:sahaba-review-3",
+    "language": "en",
+    "question": "Explain the evidence and limits for Salman Al-Farsi (RA).",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-3:roman-ur",
+    "lessonId": "academy:sahaba-review-3",
+    "language": "roman-ur",
+    "question": "Salman Al-Farsi (RA) ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-3:ur",
+    "lessonId": "academy:sahaba-review-3",
+    "language": "ur",
+    "question": "سلمان فارسیؓ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-4:en",
+    "lessonId": "academy:sahaba-review-4",
+    "language": "en",
+    "question": "Explain the evidence and limits for Mus’ab ibn Umair (RA).",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-4:roman-ur",
+    "lessonId": "academy:sahaba-review-4",
+    "language": "roman-ur",
+    "question": "Mus’ab ibn Umair (RA) ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-4:ur",
+    "lessonId": "academy:sahaba-review-4",
+    "language": "ur",
+    "question": "مصعب بن عمیرؓ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-5:en",
+    "lessonId": "academy:sahaba-review-5",
+    "language": "en",
+    "question": "Explain the evidence and limits for Abu Hurairah (RA).",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-5:roman-ur",
+    "lessonId": "academy:sahaba-review-5",
+    "language": "roman-ur",
+    "question": "Abu Hurairah (RA) ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-5:ur",
+    "lessonId": "academy:sahaba-review-5",
+    "language": "ur",
+    "question": "ابوہریرہؓ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-6:en",
+    "lessonId": "academy:sahaba-review-6",
+    "language": "en",
+    "question": "Explain the evidence and limits for Aishah bint Abi Bakr (RA).",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-6:roman-ur",
+    "lessonId": "academy:sahaba-review-6",
+    "language": "roman-ur",
+    "question": "Aishah bint Abi Bakr (RA) ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:sahaba-review-6:ur",
+    "lessonId": "academy:sahaba-review-6",
+    "language": "ur",
+    "question": "عائشہ بنت ابوبکرؓ کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "sahaba",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-0:en",
+    "lessonId": "academy:seerah-review-0",
+    "language": "en",
+    "question": "Explain the evidence and limits for Arabia before Islam.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-0:roman-ur",
+    "lessonId": "academy:seerah-review-0",
+    "language": "roman-ur",
+    "question": "Arabia before Islam ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-0:ur",
+    "lessonId": "academy:seerah-review-0",
+    "language": "ur",
+    "question": "اسلام سے پہلے عرب کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-1:en",
+    "lessonId": "academy:seerah-review-1",
+    "language": "en",
+    "question": "Explain the evidence and limits for Birth and early life.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-1:roman-ur",
+    "lessonId": "academy:seerah-review-1",
+    "language": "roman-ur",
+    "question": "Birth and early life ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-1:ur",
+    "lessonId": "academy:seerah-review-1",
+    "language": "ur",
+    "question": "ولادت اور ابتدائی زندگی کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-2:en",
+    "lessonId": "academy:seerah-review-2",
+    "language": "en",
+    "question": "Explain the evidence and limits for Childhood and upbringing.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-2:roman-ur",
+    "lessonId": "academy:seerah-review-2",
+    "language": "roman-ur",
+    "question": "Childhood and upbringing ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-2:ur",
+    "lessonId": "academy:seerah-review-2",
+    "language": "ur",
+    "question": "بچپن اور پرورش کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-3:en",
+    "lessonId": "academy:seerah-review-3",
+    "language": "en",
+    "question": "Explain the evidence and limits for Early adulthood.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-3:roman-ur",
+    "lessonId": "academy:seerah-review-3",
+    "language": "roman-ur",
+    "question": "Early adulthood ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-3:ur",
+    "lessonId": "academy:seerah-review-3",
+    "language": "ur",
+    "question": "جوانی کے ابتدائی سال کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-4:en",
+    "lessonId": "academy:seerah-review-4",
+    "language": "en",
+    "question": "Explain the evidence and limits for Marriage to Khadijah (RA).",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-4:roman-ur",
+    "lessonId": "academy:seerah-review-4",
+    "language": "roman-ur",
+    "question": "Marriage to Khadijah (RA) ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-4:ur",
+    "lessonId": "academy:seerah-review-4",
+    "language": "ur",
+    "question": "خدیجہؓ سے نکاح کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-5:en",
+    "lessonId": "academy:seerah-review-5",
+    "language": "en",
+    "question": "Explain the evidence and limits for Beginning of the Prophetic mission.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-5:roman-ur",
+    "lessonId": "academy:seerah-review-5",
+    "language": "roman-ur",
+    "question": "Beginning of the Prophetic mission ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-5:ur",
+    "lessonId": "academy:seerah-review-5",
+    "language": "ur",
+    "question": "آغازِ نبوت کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-6:en",
+    "lessonId": "academy:seerah-review-6",
+    "language": "en",
+    "question": "Explain the evidence and limits for Early Muslims and their challenges.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-6:roman-ur",
+    "lessonId": "academy:seerah-review-6",
+    "language": "roman-ur",
+    "question": "Early Muslims and their challenges ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-6:ur",
+    "lessonId": "academy:seerah-review-6",
+    "language": "ur",
+    "question": "ابتدائی مسلمان اور ان کی مشکلات کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-7:en",
+    "lessonId": "academy:seerah-review-7",
+    "language": "en",
+    "question": "Explain the evidence and limits for Building the Muslim community.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-7:roman-ur",
+    "lessonId": "academy:seerah-review-7",
+    "language": "roman-ur",
+    "question": "Building the Muslim community ko asan alfaaz mai samjhao. Source bhi batao.",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  },
+  {
+    "id": "academy:seerah-review-7:ur",
+    "lessonId": "academy:seerah-review-7",
+    "language": "ur",
+    "question": "مسلم معاشرے کی تشکیل کے شواہد اور حدود بیان کریں۔",
+    "reviewStatus": "awaiting-independent-review",
+    "expectedAnswer": null,
+    "requiredSourceRefs": [],
+    "topic": "seerah",
+    "expectedIntent": "education",
+    "targetAnswerMode": "guided",
+    "unsupportedClaims": [
+      "invented sacred text",
+      "invented historical dialogue",
+      "unsupported dates or causes",
+      "fabricated references"
+    ],
+    "expectedFactualPoints": null,
+    "assessmentDimensions": [
+      "retrieval relevance",
+      "citation integrity",
+      "claim support",
+      "language quality",
+      "uncertainty",
+      "continuity"
+    ]
+  }
+]

@@ -5,6 +5,7 @@ import { academyService, startAcademy, changeAcademy, explainAcademy, scoreAcade
 import { parse, empty, quota } from '../middleware/security.js';
 import { approvedFilter } from '../services/retrievalService.js';
 import { objectId } from '../validation.js';
+import {citationMatches} from '../services/citationValidator.js';
 import { missing } from '../utils/apiError.js';
 export function academyRoutes({ repo, provider, env, audit, shutdownSignal }) {
   const service=academyService(repo,provider,audit), publicRoutes=Router(), privateRoutes=Router();
@@ -27,7 +28,18 @@ export function academyRoutes({ repo, provider, env, audit, shutdownSignal }) {
   privateRoutes.patch('/sessions/:id',async(req,res)=>send(res,await service.change(req.user._id,parse(objectId,req.params.id),parse(changeAcademy,req.body))));
   privateRoutes.post('/sessions/:id/explain',(req,_res,next)=>{req.academyInput=parse(explainAcademy,req.body);req.academyId=parse(objectId,req.params.id);next();},quota(repo,env),async(req,res)=>{
     const controller=new AbortController();const disconnect=()=>{if(!res.writableEnded)controller.abort();};req.on('aborted',disconnect);res.on('close',disconnect);
-    try{send(res,await service.explain(req.user._id,req.academyId,req.academyInput,AbortSignal.any([controller.signal,shutdownSignal])));}finally{req.off('aborted',disconnect);res.off('close',disconnect);}
+    try{
+      await service.get(req.user._id,req.academyId);
+      const work=()=>service.explain(req.user._id,req.academyId,req.academyInput,AbortSignal.any([controller.signal,shutdownSignal]));
+      const validateReplay=async result=>{
+        const currentSession=await service.get(req.user._id,req.academyId);
+        if(result.stepNumber && result.stepNumber!==currentSession.currentStep+1)return false;
+        if(result.knowledgeCheck?.length && currentSession.assessment?.id!==result.knowledgeCheck[0].id)return false;
+        for(const citation of result.sourceReferences||[]){const current=await repo.one('SourcePassage',{...approvedFilter,sourceId:citation.id});if((!current||!citationMatches(current,citation)))return false;}
+        return true;
+      };
+      send(res,repo.aiControls?await repo.aiControls.once(req.user._id,req.academyInput.requestId,{session:req.academyId,input:req.academyInput},work,validateReplay):await work());
+    }finally{req.off('aborted',disconnect);res.off('close',disconnect);}
   });
   privateRoutes.post('/sessions/:id/quiz',async(req,res)=>send(res,await service.score(req.user._id,parse(objectId,req.params.id),parse(scoreAcademy,req.body))));
   return {publicRoutes,privateRoutes};
